@@ -48,6 +48,21 @@ Call _begin()_ to initialze the device.
 
 All values are predefined and cant't be changed.
 
+### void begin(TwoWire *wire)
+Call _begin()_ to initialze the device on another I2C bus.
+
+* Intializes the device.
+* Mode: continuation mode.
+* Sampling rate: 128
+* Measure range: 2G
+
+`
+  compass.begin(&Wire2);
+`
+
+All values are predefined and cant't be changed.
+
+
 ## loop()
 The following methods are call in the loop() method.
 
